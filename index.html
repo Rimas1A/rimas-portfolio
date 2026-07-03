@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimas Alomari — Data Science & Analytics</title>
+<meta name="description" content="Rimas Alomari — Data Engineering, Business Intelligence & Machine Learning portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Amiri&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="brand">
+      <span class="avatar">R</span>
+      <span class="wordmark">Rimas Alomari</span>
+    </a>
+    <div class="nav-right">
+      <nav class="navlinks">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <button id="lang-toggle" class="lang-btn" type="button">العربية</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div data-reveal="1">
+    <div class="kicker" data-i18n="hero.kicker"></div>
+    <h1 class="display" data-i18n="hero.headline"></h1>
+    <p class="sub" data-i18n="hero.sub"></p>
+    <div class="cta-row">
+      <a href="#work" class="btn btn-primary" data-i18n="hero.cta1"></a>
+      <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2"></a>
+    </div>
+  </div>
+  <div data-reveal="1" class="hero-portrait-wrap">
+    <div class="portrait-tint"></div>
+    <div class="img-slot rounded" data-slot-id="rimas-hero-portrait" data-placeholder-en="Add your photo" data-placeholder-ar="أضيفي صورتك" style="--r:20px; width:290px; height:360px;"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="band">
+  <div class="band-inner about-grid">
+    <div data-reveal="1" class="about-photo-wrap">
+      <div class="img-slot rounded" data-slot-id="rimas-about-photo" data-placeholder-en="Photo" data-placeholder-ar="صورة" style="--r:18px; width:300px; height:340px;"></div>
+    </div>
+    <div data-reveal="1">
+      <div class="section-head">
+        <span class="index mono">01</span>
+        <h2 class="display" data-i18n="about.title"></h2>
+      </div>
+      <p class="body-p" data-i18n="about.p1"></p>
+      <p class="body-p" data-i18n="about.p2"></p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div data-reveal="1" class="section-head with-rule">
+    <span class="index mono">02</span>
+    <h2 class="display" data-i18n="headings.skills"></h2>
+    <span class="rule"></span>
+  </div>
+  <div id="skills-grid" class="skills-grid"></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div data-reveal="1" class="section-head with-rule">
+    <span class="index mono">03</span>
+    <h2 class="display" data-i18n="headings.experience"></h2>
+    <span class="rule"></span>
+  </div>
+  <div id="experience-list" class="exp-list"></div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="section">
+  <div data-reveal="1" class="section-head with-rule">
+    <span class="index mono">04</span>
+    <h2 class="display" data-i18n="headings.work"></h2>
+    <span class="rule"></span>
+  </div>
+  <div id="filters" class="filters"></div>
+  <div id="projects-grid" class="projects-grid"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div data-reveal="1" class="contact-inner">
+    <div class="mono contact-label"><span id="contact-index">05 ·</span> <span data-i18n="nav.contact"></span></div>
+    <h2 class="display contact-title" data-i18n-html="contact.title"></h2>
+    <p class="contact-sub" data-i18n="contact.sub"></p>
+    <a href="mailto:Rimas.a.alomari@gmail.com" class="contact-email">Rimas.a.alomari@gmail.com</a>
+    <div id="socials" class="socials"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-brand">
+    <span class="avatar avatar-sm">R</span>
+    <span class="footer-word">Rimas Alomari</span>
+  </div>
+  <span class="mono footer-copy">© 2026 · <span data-i18n="hero.kicker"></span></span>
+</footer>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
