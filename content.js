@@ -9,7 +9,6 @@ const CONTENT = {
     nav: { about: 'About', skills: 'Skills', experience: 'Experience', work: 'Work', contact: 'Contact' },
     hero: {
       kicker: 'Data Science & Analytics · University of Jeddah',
-      headline: 'I design data pipelines that turn numbers into decisions.',
       sub: 'Data Engineering · Business Intelligence · Artificial Intelligence — building scalable data solutions from raw data to real insight.',
       cta1: 'View work',
       cta2: 'Get in touch',
@@ -22,7 +21,6 @@ const CONTENT = {
     headings: { skills: 'Skills', experience: 'Experience', work: 'Selected Work' },
     contact: {
       title: "Let's talk.",
-      sub: 'Open to internships, collaborations and data projects. Reach out — I usually reply within a day.',
     },
   },
   ar: {
@@ -32,7 +30,6 @@ const CONTENT = {
     nav: { about: 'نبذة', skills: 'المهارات', experience: 'الخبرات', work: 'الأعمال', contact: 'تواصل' },
     hero: {
       kicker: 'علوم وتحليل البيانات · جامعة جدة',
-      headline: 'أصمّم مسارات بيانات تُحوّل الأرقام إلى قرارات.',
       sub: 'هندسة البيانات · ذكاء الأعمال · الذكاء الاصطناعي — أبني حلول بيانات قابلة للتوسّع من البيانات الخام إلى رؤى حقيقية.',
       cta1: 'تصفّح الأعمال',
       cta2: 'تواصل معي',
@@ -45,7 +42,6 @@ const CONTENT = {
     headings: { skills: 'المهارات', experience: 'الخبرات', work: 'أعمال مختارة' },
     contact: {
       title: 'لنتحدّث.',
-      sub: 'متاحة للتدريب والتعاون ومشاريع البيانات. تواصلي معي — عادةً أرد خلال يوم.',
     },
   },
 };
