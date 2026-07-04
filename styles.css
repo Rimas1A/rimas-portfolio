@@ -109,6 +109,22 @@ body{
   background:var(--accent); opacity:.14;
 }
 
+/* ---------- LOGO CARD (hero / about mark) ---------- */
+.logo-card{
+  position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:22px; background:#fff; border:1px solid var(--border); border-radius:var(--r,20px);
+}
+.logo-circle{
+  width:104px; height:104px; border-radius:50%; background:var(--accent);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Newsreader', serif; font-weight:600; font-size:60px; color:#fff; line-height:1;
+  box-shadow:0 16px 34px -16px rgba(255,90,30,.65);
+}
+.logo-word{
+  font-family:'Newsreader', serif; font-weight:500; font-size:24px; letter-spacing:-.02em; color:var(--ink);
+}
+.logo-word .dot{ color:var(--accent); }
+
 /* ---------- IMAGE SLOT ---------- */
 .img-slot{
   position:relative; overflow:hidden; background:rgba(0,0,0,.04);
@@ -239,8 +255,10 @@ body{
 @media (max-width: 480px){
   .nav-inner{ padding:14px 18px; }
   .wordmark{ font-size:16px; }
-  .hero-portrait-wrap .img-slot{ width:220px !important; height:270px !important; }
-  .about-photo-wrap .img-slot{ width:220px !important; height:250px !important; }
+  .hero-portrait-wrap .logo-card{ width:220px !important; height:270px !important; }
+  .about-photo-wrap .logo-card{ width:220px !important; height:250px !important; }
+  .logo-circle{ width:84px; height:84px; font-size:48px; }
+  .logo-word{ font-size:20px; }
   .contact{ padding:60px 20px; }
   .social-tile{ min-width:130px; flex:1; }
 }

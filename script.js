@@ -255,8 +255,6 @@
     renderFilters();
     renderProjects();
     renderSocials();
-    // Static (non-list) slots need re-init once, and re-caption on lang change.
-    initImageSlots(document.querySelectorAll('#hero .img-slot, #about .img-slot'));
     // Skill/experience/project cards observe themselves when (re)built above;
     // this catches the static blocks (hero, about, contact, section heads)
     // that live in the original markup and are never rebuilt. observeReveal
